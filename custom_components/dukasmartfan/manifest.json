@@ -11,5 +11,5 @@
   "requirements": [
     "git+https://github.com/niclaskn/duka_smartfan_sdk.git@f11735b3071d3b9639a30814afb480c4989b82c2#egg=duka_smartfan_sdk"
   ],
-  "version": "2026.11.0"
+  "version": "2026.12.0b1"
 }
